@@ -1,0 +1,42 @@
+[
+  {
+    "name": "rajdeep",
+    "age": 32,
+    "email": "rajdeepgmail.com",
+    "Account Number": "wfrgferger",
+    "balance": 0,
+    "pin": 7878
+  },
+  {
+    "name": "raju",
+    "age": 69,
+    "email": "rajudon.gmailcom",
+    "Account Number": "wfrgferger",
+    "balance": 0,
+    "pin": 7878
+  },
+  {
+    "name": "deepbhuva",
+    "age": 90,
+    "email": "deepgmail.com",
+    "Account Number": "NVIN275sQpx7",
+    "balance": 500,
+    "pin": 0
+  },
+  {
+    "name": "vivak",
+    "age": 23,
+    "email": "pundu@gmail.com",
+    "Account Number": "uO5qD8BGN2L9",
+    "balance": 4500,
+    "pin": 6969
+  },
+  {
+    "name": "teju",
+    "age": 19,
+    "email": "tejuschokechy@gmail.com",
+    "Account Number": "43WS62RARC",
+    "balance": 940000,
+    "pin": 0
+  }
+]
